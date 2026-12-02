@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/tucuman/acts",
+ "path": "argentina/tucuman/acts",
+ "acts": 1,
+ "future_branch": "futuro",
+ "publisher": "Honorable Legislatura de Tucumán",
+ "name": "Tucumán",
+ "code": "AR-T",
+ "language": "es",
+ "coverage": "1 acts, 1 dated versions from 2006-06-07 to 2006-06-07; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2006-06-07",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Honorable Legislatura de Tucumán.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
